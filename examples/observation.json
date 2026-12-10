@@ -1,0 +1,74 @@
+{
+  "elapsed_day": 45,
+  "transplant_date_known": true,
+  "observed_traits": {
+    "LAI": null,
+    "AGB": 2160.21,
+    "LNC": 3.35,
+    "DVS": 0.48
+  },
+  "record_id": "plot_001",
+  "station_images": [
+    {
+      "file": "station/images/frame_01.jpg",
+      "width": 672,
+      "height": 352,
+      "sha256": "b7618eb13c97620772752a9f486d37e4d523f2f11e70b05aa35eb66ad3e17d78"
+    }
+  ],
+  "phone_images": [
+    {
+      "file": "phone/images/replicate_01/A.jpg",
+      "width": 512,
+      "height": 384,
+      "sha256": "6a0d1b2f980d6059c62f2a4a51d99ab337c038e56e2c3281587f4cc18c3c69df",
+      "replicate": 1,
+      "view": "A",
+      "view_id": 0
+    },
+    {
+      "file": "phone/images/replicate_01/B.jpg",
+      "width": 512,
+      "height": 384,
+      "sha256": "9cfbb05de8cb3e35aa82a782fa4fd3ab9143f974a6ecb25c281b6d7f832853b7",
+      "replicate": 1,
+      "view": "B",
+      "view_id": 1
+    },
+    {
+      "file": "phone/images/replicate_01/C.jpg",
+      "width": 512,
+      "height": 384,
+      "sha256": "9e51bddbf39f8df28a50c23bb78503befe497a4f60728d1c779d83eef7828f95",
+      "replicate": 1,
+      "view": "C",
+      "view_id": 2
+    },
+    {
+      "file": "phone/images/replicate_01/D.jpg",
+      "width": 512,
+      "height": 384,
+      "sha256": "5d8e62a1fb4d1bc63b83211cd4802a57780ad4f88136683e8aa611b0b0d9ecde",
+      "replicate": 1,
+      "view": "D",
+      "view_id": 3
+    }
+  ],
+  "satellite_scenes": [
+    {
+      "source": "S1",
+      "elapsed_day": 43,
+      "collection": "COPERNICUS/S1_GRD",
+      "bands": {
+        "vv_db": -10.190597925925484,
+        "vh_db": -16.900466291653146
+      },
+      "conditions": {
+        "incidence_angle_scaled": 0.506160175243,
+        "ascending_flag": 1.0,
+        "relative_orbit_scaled": 0.0628571428571,
+        "support_radius_scaled": 0.666666666667
+      }
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+record_id,elapsed_day,sensor,vv_db,vh_db,incidence_angle_scaled,ascending_flag,relative_orbit_scaled,support_radius_scaled
+plot_001,43,S1,-10.190597925925484,-16.900466291653146,0.506160175243,1.0,0.0628571428571,0.666666666667
